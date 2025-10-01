@@ -30,7 +30,7 @@ export default function ForgotPasswordPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-green-200 to-blue-300 p-4">
       <div className="w-full max-w-md bg-white shadow-lg rounded-xl p-6">
         <h1 className="text-2xl font-bold text-center mb-6">ลืมรหัสผ่าน</h1>
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
